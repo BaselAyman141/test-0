@@ -10,7 +10,7 @@ function checkPassword() {
     attempts++;
     if(navigator.vibrate) navigator.vibrate(200);
     msg.innerText = attempts === 1
-      ? "جري تاني ي بطتي 🦆❤️"
-      : "زركزي ي بنوتي 😘💗";
+      ? "جربي تاني ي بطتي 🦆❤️"
+      : "ركزي ي بنوتي 😘💗";
   }
 }
